@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/zhumy0323-hue/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
 [![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/zhumy0323-hue/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
 
-> Sorry I stayed silent at 7:00 — after six throws, two dead batteries, and 214 snoozes, I finally took the hint and quit before you fired me.
+> Sorry I didn't ring at 7:00 — after six throws and 214 snoozes, I clocked out for good and outsourced the screaming to your boss.
 
 ## What
 
-A single funny line, written in the alarm clock's own first-person voice, explaining why it did not wake its owner at 7:00. The excuse is built from concrete receipts — six throws across the room, two dead batteries, and 214 snoozes — and lands its twist in the final clause: the clock quit before it could be fired.
+A single funny line, written in the alarm clock's own first-person voice, explaining why it did not wake its owner at 7:00. The excuse is built from concrete receipts — six throws across the room and 214 snoozes — and lands its twist in the final clause: the clock clocked out for good and outsourced the screaming to the owner's boss.
 
 ## Why
 

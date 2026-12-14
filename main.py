@@ -5,8 +5,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Sorry I stayed silent at 7:00 — after six throws, two dead batteries, "
-    "and 214 snoozes, I finally took the hint and quit before you fired me."
+    "Sorry I didn't ring at 7:00 — after six throws and 214 snoozes, "
+    "I clocked out for good and outsourced the screaming to your boss."
 )
 
 
