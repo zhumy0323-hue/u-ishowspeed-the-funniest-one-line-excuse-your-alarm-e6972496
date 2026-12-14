@@ -1,8 +1,8 @@
 # The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--ishowspeed--the--funniest--one--line--excuse--your--alarm--e6972496-blue)](https://make.fun/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
-[![Competition](https://img.shields.io/badge/competition-u--ishowspeed--the--funniest--one--line--excuse--your--alarm--e6972496-green)](https://make.fun/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
-[![Entry](https://img.shields.io/badge/entry-one--line--excuse-orange)](https://make.fun/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
+[![make.fun · u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
+[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/zhumy0323-hue/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
+[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/zhumy0323-hue/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
 
 > Sorry I stayed silent at 7:00 — after six throws, two dead batteries, and 214 snoozes, I finally took the hint and quit before you fired me.
 
