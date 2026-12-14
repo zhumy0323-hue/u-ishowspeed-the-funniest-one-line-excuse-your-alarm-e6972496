@@ -1,0 +1,19 @@
+# The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You
+
+[![make.fun](https://img.shields.io/badge/make.fun-u--ishowspeed--the--funniest--one--line--excuse--your--alarm--e6972496-blue)](https://make.fun/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
+[![Competition](https://img.shields.io/badge/competition-u--ishowspeed--the--funniest--one--line--excuse--your--alarm--e6972496-green)](https://make.fun/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
+[![Entry](https://img.shields.io/badge/entry-one--line--excuse-orange)](https://make.fun/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
+
+> Sorry I stayed silent at 7:00 — after six throws, two dead batteries, and 214 snoozes, I finally took the hint and quit before you fired me.
+
+## What
+
+A single funny line, written in the alarm clock's own first-person voice, explaining why it did not wake its owner at 7:00. The excuse is built from concrete receipts — six throws across the room, two dead batteries, and 214 snoozes — and lands its twist in the final clause: the clock quit before it could be fired.
+
+## Why
+
+Alarm clocks absorb a daily cycle of dread, snoozing, and outright violence without ever getting to defend themselves. Giving the clock the microphone flips that power dynamic: instead of another apology for oversleeping, the clock presents its evidence and resigns. The specific numbers make the grievance feel earned rather than generic, and the resignation twist turns a familiar morning failure into a tiny workplace breakup.
+
+## How
+
+Run `python3 main.py`. The script validates that the line is non-empty, contains no line breaks, and stays within the 200-character limit, then writes it to `entry.txt` inside `$MAKEFUN_OUTPUT_DIR` when that environment variable is set, or to `./entry.txt` in the current directory otherwise.
